@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Aurex</string>
+    <string name="accessibility_description">Aurex utilizes Accessibility Services to scan visible text on the active screen and automate touches or text inputs under direct user instruction.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Aurex",
+  "description": "An AI-native Android assistant waking on 'Hello Aurex', executing system automations using Accessibility, Notifications, and Device Admin, powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
